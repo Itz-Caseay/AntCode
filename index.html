@@ -7,6 +7,7 @@
   <!-- Google Font: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="shortcut icon" href="./xxxxxx.png" type="image/x-icon">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -705,60 +706,101 @@ agent.automate(<span class="text-emerald-700">"attendee_sync"</span>)</code></pr
       <!-- Two-Column Narrative: About Us & Why Us / Why We Exist -->
       <div class="mt-10 sm:mt-12 grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
         
-        <!-- Left Block: About Us -->
-        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-[#EAEAEF] shadow-card space-y-4">
-          <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#7C00FF]">
-            <span class="w-2 h-2 rounded-full bg-[#7C00FF]"></span>
-            <span>About Us</span>
-          </div>
-          <p class="text-sm sm:text-base text-[#111115] leading-relaxed">
-            For two years in Bambili, we built — a university attendance system nobody asked us to build, hackathon projects that pushed us further than our coursework did, websites for people who just needed something that worked. Somewhere in that process, a question became impossible to ignore: <strong>why not use these same skills to actually help people solve real problems — and build something sustainable while doing it?</strong>
-          </p>
-          <p class="text-sm sm:text-base text-[#5E5E68] leading-relaxed">
-            That question is AntCode Hub. Today, we bridge the <strong>80–85% theoretical gap</strong> in Cameroon's tech education through practical hybrid training, mentorship, and real-world software engineering.
-          </p>
-          <p class="text-sm sm:text-base text-[#111115] font-medium leading-relaxed">
-            We're early. We're honest about that. But we'd rather start and learn in motion than wait for a perfect plan that never ships.
-          </p>
-        </div>
-
-        <!-- Right Block: Why Us / Why We Exist -->
-        <div id="why-us" class="bg-gradient-to-br from-[#F4EBFF] via-[#FAF7FF] to-[#EFE5FF] rounded-3xl p-6 sm:p-8 border border-[#7C00FF]/20 space-y-4">
-          <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#4B00B5]">
-            <span class="w-2 h-2 rounded-full bg-[#7C00FF]"></span>
-            <span>Why Us &bull; Why We Exist</span>
-          </div>
-          <h3 class="text-xl sm:text-2xl font-extrabold text-[#111115]">
-            The world doesn't wait for the cautious.
-          </h3>
-          <p class="text-sm sm:text-base text-[#111115] leading-relaxed">
-            Every day, organizations willing to digitalize and rebuild how they work are the ones pulling ahead. We watched that gap up close — organizations that wanted to modernize, but met unreliable freelancers, agencies too slow and expensive for Africa, or vendors who never asked what the business actually needed.
-          </p>
-          <div class="p-4 rounded-2xl bg-white/90 border border-[#7C00FF]/20">
-            <p class="text-sm sm:text-base font-bold text-[#4B00B5]">
-              We exist to close that gap — with software engineering, data, and AI that's built fast, built to work, and built by a team that stays.
+        <!-- Left Block: About Us (Condensed + Picture Box + Read More) -->
+        <div class="editorial-card bg-white rounded-3xl p-6 sm:p-8 border border-[#EAEAEF] shadow-card flex flex-col justify-between gap-5">
+          <div class="space-y-4">
+            <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#7C00FF]">
+              <span class="w-2 h-2 rounded-full bg-[#7C00FF]"></span>
+              <span>About Us</span>
+            </div>
+            <!-- Picture Placeholder Box: About Us / Hub & Team Photo -->
+            <div class="relative w-full aspect-video rounded-2xl overflow-hidden border-2 border-dashed border-[#7C00FF]/30 bg-[#F4EBFF]/60 dot-matrix flex flex-col items-center justify-center text-center p-4">
+              <!-- Replace the src below with your real Hub / Team photo path or URL -->
+              <img
+                src="./about-us.jpg"
+                alt="AntCode Hub team and workspace in Bamenda / Bambili"
+                class="absolute inset-0 w-full h-full object-cover rounded-xl"
+                onerror="this.classList.add('hidden')"
+              />
+              <div class="flex flex-col items-center gap-2">
+                <span class="w-11 h-11 rounded-full bg-white shadow-xs flex items-center justify-center text-[#7C00FF]">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="12" cy="13" r="4"/>
+                  </svg>
+                </span>
+                <p class="text-xs font-bold text-[#4B00B5]">Add Hub / Team Photo</p>
+                <p class="text-[11px] text-[#5E5E68]">Replace <code class="bg-white/80 px-1.5 py-0.5 rounded font-mono text-[10px]">src</code> inside this card</p>
+              </div>
+            </div>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-[#111115]">
+              From two students building in Bambili to a tech hub for Africa.
+            </h3>
+            <p class="text-sm sm:text-base text-[#5E5E68] leading-relaxed">
+              We started by building tools nobody asked for—an attendance system, hackathon prototypes, and websites that worked. Today, AntCode Hub bridges the theory-practice gap in tech education through hands-on training and real software delivery.
             </p>
           </div>
-          <!-- How We Work: Certainty, Care, Context -->
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
-            <div class="bg-white/90 rounded-2xl p-3.5 border border-[#7C00FF]/15">
-              <h4 class="text-xs font-extrabold uppercase tracking-wider text-[#7C00FF]">Certainty</h4>
-              <p class="text-xs text-[#5E5E68] mt-1">Fixed scope, fixed price, no surprises.</p>
+          <div class="pt-2">
+            <button
+              type="button"
+              onclick="openModal('story-about')"
+              class="chevron-link inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-[#F4EBFF] hover:bg-[#7C00FF] text-[#7C00FF] hover:text-white font-bold text-sm transition-colors cursor-pointer"
+            >
+              <span>Read More</span>
+              <span class="chevron-arrow text-base leading-none">&rarr;</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Block: Why Us / Why We Exist (Condensed + Picture Box + Read More) -->
+        <div id="why-us" class="editorial-card bg-gradient-to-br from-[#F4EBFF] via-[#FAF7FF] to-[#EFE5FF] rounded-3xl p-6 sm:p-8 border border-[#7C00FF]/20 shadow-card flex flex-col justify-between gap-5">
+          <div class="space-y-4">
+            <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#4B00B5]">
+              <span class="w-2 h-2 rounded-full bg-[#7C00FF]"></span>
+              <span>Why Us &bull; Why We Exist</span>
             </div>
-            <div class="bg-white/90 rounded-2xl p-3.5 border border-[#7C00FF]/15">
-              <h4 class="text-xs font-extrabold uppercase tracking-wider text-[#7C00FF]">Care</h4>
-              <p class="text-xs text-[#5E5E68] mt-1">Ongoing post-launch support.</p>
+            <!-- Picture Placeholder Box: Mission / Impact Photo -->
+            <div class="relative w-full aspect-video rounded-2xl overflow-hidden border-2 border-dashed border-[#4B00B5]/30 bg-white/80 dot-matrix flex flex-col items-center justify-center text-center p-4">
+              <!-- Replace the src below with your real Mission / Impact photo path or URL -->
+              <img
+                src="why-us.jpg"
+                alt="AntCode Hub team and workspace in Bamenda / Bambili"
+                class="absolute inset-0 w-full h-full object-cover rounded-xl"
+                onerror="this.classList.add('hidden')"
+              />
+              <div class="flex flex-col items-center gap-2">
+                <span class="w-11 h-11 rounded-full bg-[#F4EBFF] shadow-xs flex items-center justify-center text-[#4B00B5]">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="12" cy="13" r="4"/>
+                  </svg>
+                </span>
+                <p class="text-xs font-bold text-[#4B00B5]">Add Impact / Mission Photo</p>
+                <p class="text-[11px] text-[#5E5E68]">Replace <code class="bg-[#F4EBFF] px-1.5 py-0.5 rounded font-mono text-[10px]">src</code> inside this card</p>
+              </div>
             </div>
-            <div class="bg-white/90 rounded-2xl p-3.5 border border-[#7C00FF]/15">
-              <h4 class="text-xs font-extrabold uppercase tracking-wider text-[#7C00FF]">Context</h4>
-              <p class="text-xs text-[#5E5E68] mt-1">Built for Africa's real market.</p>
-            </div>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-[#111115]">
+              The world doesn't wait for the cautious.
+            </h3>
+            <p class="text-sm sm:text-base text-[#5E5E68] leading-relaxed">
+              Organizations that digitalize pull ahead while others stay stuck with manual work. We exist to close that gap with fast, reliable software, data, and AI built by a team that stays after launch.
+            </p>
+          </div>
+          <div class="pt-2">
+            <button
+              type="button"
+              onclick="openModal('story-why-us')"
+              class="chevron-link inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-white hover:bg-[#7C00FF] text-[#4B00B5] hover:text-white border border-[#7C00FF]/20 font-bold text-sm transition-colors cursor-pointer"
+            >
+              <span>Read More</span>
+              <span class="chevron-arrow text-base leading-none">&rarr;</span>
+            </button>
           </div>
         </div>
 
       </div>
 
-      <!-- Founding Team Cards with Custom SVG Portraits -->
+      <!-- Founding Team Cards with Dedicated Founder Photo Placeholder Boxes -->
       <div id="our-team" class="mt-14 pt-12 border-t border-[#EAEAEF]">
         <div class="text-center max-w-2xl mx-auto">
           <span class="text-xs font-bold uppercase tracking-widest text-[#7C00FF]">Our Team</span>
@@ -770,18 +812,24 @@ agent.automate(<span class="text-emerald-700">"attendee_sync"</span>)</code></pr
           <!-- Co-Founder & Lead Strategist -->
           <div class="editorial-card bg-white rounded-3xl p-6 sm:p-7 border border-[#EAEAEF] shadow-card flex flex-col justify-between">
             <div>
-              <div class="w-24 h-24 rounded-2xl bg-gradient-to-br from-[#8400FF] to-[#4B00B5] p-1 mx-auto shadow-md">
-                <svg class="w-full h-full rounded-xl bg-[#F4EBFF]" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <rect width="120" height="120" fill="#F4EBFF"/>
-                  <circle cx="60" cy="45" r="20" fill="#2D1B4E"/>
-                  <path d="M26 112C26 90 41 76 60 76C79 76 94 90 94 112" fill="#4B00B5"/>
-                  <path d="M46 78L60 94L74 78" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
-                  <circle cx="60" cy="45" r="15" fill="#6D4C41"/>
-                  <path d="M45 41C45 31 52 25 60 25C68 25 75 31 75 41" fill="#181326"/>
+              <!-- Dedicated Founder Photo Placeholder Box -->
+              <div class="w-32 h-32 rounded-2xl border-2 border-dashed border-[#7C00FF]/35 bg-[#F4EBFF]/60 mx-auto overflow-hidden flex flex-col items-center justify-center text-center p-2 relative">
+                <!-- Replace src with the real founder image path or URL -->
+                <img
+                  src="talla.jpg"
+                  alt="Co-Founder & Lead Strategist portrait"
+                  class="absolute inset-0 w-full h-full object-cover rounded-xl"
+                  onerror="this.classList.add('hidden')"
+                />
+                <svg class="w-7 h-7 text-[#7C00FF]/80 mb-1" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="12" cy="13" r="4"/>
                 </svg>
+                <span class="text-[10px] font-bold text-[#4B00B5] leading-tight">Founder Photo</span>
+                <span class="text-[9px] text-[#5E5E68] mt-0.5">Replace src</span>
               </div>
               <div class="text-center mt-4">
-                <h4 class="text-lg font-extrabold text-[#111115]">Co-Founder &amp; Lead Strategist</h4>
+                <h4 class="text-lg font-extrabold text-[#111115]">Soh Tallah Eric</h4>
                 <p class="text-xs font-bold text-[#7C00FF] uppercase tracking-wider mt-0.5">Business Development &amp; Strategy</p>
               </div>
               <p class="mt-3 text-xs sm:text-sm text-[#5E5E68] leading-relaxed">
@@ -797,19 +845,24 @@ agent.automate(<span class="text-emerald-700">"attendee_sync"</span>)</code></pr
           <!-- Ibrahim -->
           <div class="editorial-card bg-white rounded-3xl p-6 sm:p-7 border border-[#EAEAEF] shadow-card flex flex-col justify-between">
             <div>
-              <div class="w-24 h-24 rounded-2xl bg-gradient-to-br from-[#8400FF] to-[#4B00B5] p-1 mx-auto shadow-md">
-                <svg class="w-full h-full rounded-xl bg-[#F4EBFF]" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <rect width="120" height="120" fill="#EDE2FF"/>
-                  <path d="M24 112C24 89 40 75 60 75C80 75 96 89 96 112" fill="#7C00FF"/>
-                  <circle cx="60" cy="45" r="16" fill="#5D4037"/>
-                  <path d="M44 40C44 29 51 24 60 24C69 24 76 29 76 40" fill="#111115"/>
-                  <rect x="48" y="42" width="10" height="6" rx="2" stroke="#FFFFFF" stroke-width="1.5"/>
-                  <rect x="62" y="42" width="10" height="6" rx="2" stroke="#FFFFFF" stroke-width="1.5"/>
-                  <line x1="58" y1="45" x2="62" y2="45" stroke="#FFFFFF" stroke-width="1.5"/>
+              <!-- Dedicated Founder Photo Placeholder Box -->
+              <div class="w-32 h-32 rounded-2xl border-2 border-dashed border-[#7C00FF]/35 bg-[#F4EBFF]/60 mx-auto overflow-hidden flex flex-col items-center justify-center text-center p-2 relative">
+                <!-- Replace src with Ibrahim's real image path or URL -->
+                <img
+                  src="./rahim.jfif"
+                  alt="Ibrahim — Software, AI & Cloud Engineering"
+                  class="absolute inset-0 w-full h-full object-cover rounded-xl"
+                  onerror="this.classList.add('hidden')"
+                />
+                <svg class="w-7 h-7 text-[#7C00FF]/80 mb-1" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="12" cy="13" r="4"/>
                 </svg>
+                <span class="text-[10px] font-bold text-[#4B00B5] leading-tight">Founder Photo</span>
+                <span class="text-[9px] text-[#5E5E68] mt-0.5">Replace src</span>
               </div>
               <div class="text-center mt-4">
-                <h4 class="text-lg font-extrabold text-[#111115]">Ibrahim</h4>
+                <h4 class="text-lg font-extrabold text-[#111115]">Fonyuy Ibrahim</h4>
                 <p class="text-xs font-bold text-[#7C00FF] uppercase tracking-wider mt-0.5">Software, AI &amp; Cloud Engineering</p>
               </div>
               <p class="mt-3 text-xs sm:text-sm text-[#5E5E68] leading-relaxed">
@@ -825,18 +878,24 @@ agent.automate(<span class="text-emerald-700">"attendee_sync"</span>)</code></pr
           <!-- Leticia -->
           <div class="editorial-card bg-white rounded-3xl p-6 sm:p-7 border border-[#EAEAEF] shadow-card flex flex-col justify-between">
             <div>
-              <div class="w-24 h-24 rounded-2xl bg-gradient-to-br from-[#8400FF] to-[#4B00B5] p-1 mx-auto shadow-md">
-                <svg class="w-full h-full rounded-xl bg-[#F4EBFF]" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <rect width="120" height="120" fill="#F4EBFF"/>
-                  <circle cx="60" cy="44" r="22" fill="#181326"/>
-                  <path d="M24 112C24 90 40 76 60 76C80 76 96 90 96 112" fill="#4B00B5"/>
-                  <circle cx="60" cy="46" r="15" fill="#6D4C41"/>
-                  <path d="M44 46C44 33 51 27 60 27C69 27 76 33 76 46" fill="#181326"/>
-                  <circle cx="60" cy="22" r="7" fill="#181326"/>
+              <!-- Dedicated Founder Photo Placeholder Box -->
+              <div class="w-32 h-32 rounded-2xl border-2 border-dashed border-[#7C00FF]/35 bg-[#F4EBFF]/60 mx-auto overflow-hidden flex flex-col items-center justify-center text-center p-2 relative">
+                <!-- Replace src with Leticia's real image path or URL -->
+                <img
+                  src="https://placehold.co/320x320/F4EBFF/4B00B5?text=Leticia"
+                  alt="Leticia — AI, Data Science & Machine Learning"
+                  class="absolute inset-0 w-full h-full object-cover rounded-xl"
+                  onerror="this.classList.add('hidden')"
+                />
+                <svg class="w-7 h-7 text-[#7C00FF]/80 mb-1" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="12" cy="13" r="4"/>
                 </svg>
+                <span class="text-[10px] font-bold text-[#4B00B5] leading-tight">Founder Photo</span>
+                <span class="text-[9px] text-[#5E5E68] mt-0.5">Replace src</span>
               </div>
               <div class="text-center mt-4">
-                <h4 class="text-lg font-extrabold text-[#111115]">Leticia</h4>
+                <h4 class="text-lg font-extrabold text-[#111115]">Longsti Leticia</h4>
                 <p class="text-xs font-bold text-[#7C00FF] uppercase tracking-wider mt-0.5">AI, Data Science &amp; Machine Learning</p>
               </div>
               <p class="mt-3 text-xs sm:text-sm text-[#5E5E68] leading-relaxed">
@@ -1314,11 +1373,38 @@ agent.automate(<span class="text-emerald-700">"attendee_sync"</span>)</code></pr
         tags: ['Fellowship', 'Leadership', 'Mentorship']
       },
       'story-about': {
-        badge: 'Our Story',
+        badge: 'Our Story • About Us',
         title: 'About AntCode Hub',
-        subtitle: 'Bamenda / Bambili, Cameroon',
-        content: `<p>AntCode started as university students who couldn't stop building things—an attendance system, hackathon projects, and websites that worked. Today we bridge the theory-practice gap in African tech education while delivering reliable software, data, and AI solutions.</p>`,
-        tags: ['Our Story', 'Bamenda', 'Bambili']
+        subtitle: 'It started as two students who couldn’t stop building things.',
+        content: `<p>For two years in Bambili, we built — a university attendance system nobody asked us to build, hackathon projects that pushed us further than our coursework did, websites for people who just needed something that worked.</p>
+          <p>Somewhere in that process, a question became impossible to ignore: <strong>why not use these same skills to actually help people solve real problems — and build something sustainable while doing it?</strong></p>
+          <p>That question is AntCode Hub. Today, we bridge the <strong>80–85% theoretical gap</strong> in Cameroon's tech education through practical hybrid training, mentorship, and real-world software engineering. We're early and honest about that—we'd rather start and learn in motion than wait for a perfect plan that never ships.</p>`,
+        tags: ['Our Story', 'Bamenda', 'Bambili', 'Hybrid Hub']
+      },
+      'story-why-us': {
+        badge: 'Why Us • Why We Exist',
+        title: 'The world doesn’t wait for the cautious.',
+        subtitle: 'Built fast, built to work, and built by a team that stays.',
+        content: `<p>Every day, the organizations willing to take the risk — to digitalize, to integrate technology, to rebuild how they work — are the ones pulling ahead. The rest stay stuck: manual processes, disconnected systems, decisions made on guesswork instead of data.</p>
+          <p>We started AntCode because we watched that gap up close — organizations that wanted to modernize, but couldn't find a technical partner they could actually trust. Freelancers who disappeared after launch. Agencies too slow and too expensive for the reality of building in Africa. Vendors who sold "digital transformation" without ever asking what the business actually needed.</p>
+          <div class="p-4 rounded-2xl bg-[#F4EBFF] border border-[#7C00FF]/20">
+            <p class="text-sm font-bold text-[#4B00B5]">We exist to close that gap — with software engineering, data, and AI that's built fast, built to work, and built by a team that stays.</p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+            <div class="bg-[#F7F7F9] rounded-xl p-3 border border-[#EAEAEF]">
+              <h4 class="text-xs font-extrabold uppercase tracking-wider text-[#7C00FF]">Certainty</h4>
+              <p class="text-xs text-[#5E5E68] mt-1">Fixed scope, fixed price, no surprises mid-project.</p>
+            </div>
+            <div class="bg-[#F7F7F9] rounded-xl p-3 border border-[#EAEAEF]">
+              <h4 class="text-xs font-extrabold uppercase tracking-wider text-[#7C00FF]">Care</h4>
+              <p class="text-xs text-[#5E5E68] mt-1">Ongoing post-launch support on every build.</p>
+            </div>
+            <div class="bg-[#F7F7F9] rounded-xl p-3 border border-[#EAEAEF]">
+              <h4 class="text-xs font-extrabold uppercase tracking-wider text-[#7C00FF]">Context</h4>
+              <p class="text-xs text-[#5E5E68] mt-1">Built for Africa's real market, not a borrowed playbook.</p>
+            </div>
+          </div>`,
+        tags: ['Why Us', 'Certainty', 'Care', 'Context']
       }
     };
 
